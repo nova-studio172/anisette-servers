@@ -2,7 +2,7 @@
   "servers": [
     {
       "name": "StikStore",
-      "address": "https://stikstore.app",
+      "address": "https://ani2.stikstore.app",
       "kind": 0
     },
     {
