@@ -1,8 +1,8 @@
 {
   "servers": [
     {
-      "name": "Shah Ji Private Server",
-      "address": "https://shahji-anisette-servers.onrender.com"
+      "name": "StikStore",
+      "address": "https://stikstore.app",
       "kind": 0
     }
   ]
