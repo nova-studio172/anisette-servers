@@ -109,6 +109,12 @@
             "name": "Lill q",
             "address": "https://anisette.lillq.me",
             "kind": 2
+        },
+        {
+            "name": "StikStore",
+            "address": "https://ani3.stikstore.app",
+            "kind": 0
         }
+
     ]
 }
