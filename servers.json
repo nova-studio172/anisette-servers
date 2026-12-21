@@ -125,6 +125,11 @@
       "name": "iLoader",
       "address": "https://ani.iloader.app",
       "kind": 2
+    },
+    {
+      "name": "Nova Studio",
+      "address": "https://anisette-server-production-78653dcb.up.railway.app",
+      "kind": 1
     }
   ],
   "cache": "https://servers.sidestore.io/servers.json.hash"
