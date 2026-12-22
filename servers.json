@@ -129,7 +129,7 @@
     {
       "name": "Nova Studio",
       "address": "https://anisette-server-production-78653dcb.up.railway.app",
-      "kind": 1
+      "kind": 2
     }
   ],
   "cache": "https://servers.sidestore.io/servers.json.hash"
